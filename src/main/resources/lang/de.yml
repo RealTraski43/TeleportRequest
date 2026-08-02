@@ -1,0 +1,44 @@
+# Deutsche Sprachdatei (Standard) - Formatierung im MiniMessage-Format.
+# Platzhalter wie <player> oder <seconds> werden vom Plugin ersetzt.
+
+prefix: '<gray>[</gray><aqua>TP</aqua><gray>]</gray> '
+
+usage:
+  tpa: '<gray>Verwendung: <white>/tpa <spieler></white></gray>'
+
+error:
+  players-only: '<red>Diesen Befehl koennen nur Spieler ausfuehren.</red>'
+  player-not-found: '<red>Der Spieler <white><player></white> ist nicht online.</red>'
+  self-request: '<red>Du kannst dir selbst keine Teleportanfrage senden.</red>'
+  already-pending: '<red>Du hast <white><player></white> bereits eine Anfrage gesendet.</red>'
+  target-ignoring: '<red><white><player></white> empfaengt derzeit keine Teleportanfragen.</red>'
+  no-request: '<red>Von <white><player></white> liegt keine offene Anfrage vor.</red>'
+  no-requests: '<red>Du hast derzeit keine offenen Teleportanfragen.</red>'
+  requester-offline: '<red><white><player></white> ist nicht mehr online.</red>'
+  teleport-failed: '<red>Die Teleportation konnte nicht ausgefuehrt werden.</red>'
+
+request:
+  sent: '<green>Anfrage an <white><player></white> gesendet. Sie verfaellt in <white><seconds></white> Sekunden.</green>'
+  received: '<white><player></white> <gray>moechte sich zu dir teleportieren (<white><seconds></white> Sekunden Zeit).</gray> <accept_button> <deny_button>'
+  accepted-sender: '<green><white><player></white> hat deine Anfrage angenommen. Du wirst teleportiert.</green>'
+  accepted-target: '<green>Du hast die Anfrage von <white><player></white> angenommen.</green>'
+  denied-sender: '<red><white><player></white> hat deine Anfrage abgelehnt.</red>'
+  denied-target: '<gray>Du hast die Anfrage von <white><player></white> abgelehnt.</gray>'
+  expired-sender: '<gray>Deine Anfrage an <white><player></white> ist abgelaufen.</gray>'
+  expired-target: '<gray>Die Anfrage von <white><player></white> ist abgelaufen.</gray>'
+  cancelled-quit: '<gray>Die Teleportanfrage wurde aufgehoben, da <white><player></white> den Server verlassen hat.</gray>'
+
+button:
+  accept: '<green>[Annehmen]</green>'
+  accept-hover: '<green>Anfrage annehmen</green>'
+  deny: '<red>[Ablehnen]</red>'
+  deny-hover: '<red>Anfrage ablehnen</red>'
+
+ignore:
+  enabled: '<gray>Du empfaengst ab sofort <red>keine</red> Teleportanfragen mehr. Offene Anfragen wurden verworfen.</gray>'
+  disabled: '<gray>Du empfaengst ab sofort <green>wieder</green> Teleportanfragen.</gray>'
+
+admin:
+  usage: '<gray>Verwendung: <white>/teleportrequest reload</white> oder <white>/teleportrequest version</white></gray>'
+  reloaded: '<green>Konfiguration und Sprachdateien wurden neu geladen.</green>'
+  version: '<gray>TeleportRequest Version <white><version></white></gray>'
