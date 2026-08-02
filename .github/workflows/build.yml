@@ -1,0 +1,34 @@
+name: Build
+
+on:
+  push:
+    branches: [ main, develop, 'feature/**', 'release/**', 'hotfix/**' ]
+  pull_request:
+    branches: [ main, develop ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v7
+
+      - name: JDK 25 einrichten
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - name: Gradle einrichten
+        uses: gradle/actions/setup-gradle@v6
+
+      - name: Bauen und testen
+        run: ./gradlew build --no-daemon
+
+      - name: Plugin-Jar als Artefakt speichern
+        uses: actions/upload-artifact@v7
+        with:
+          name: TeleportRequest
+          path: build/libs/*.jar
+          if-no-files-found: error

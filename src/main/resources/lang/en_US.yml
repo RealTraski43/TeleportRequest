@@ -1,0 +1,44 @@
+# US English language file - MiniMessage formatting.
+# Placeholders such as <player> or <seconds> are replaced by the plugin.
+
+prefix: '<gray>[</gray><aqua>TP</aqua><gray>]</gray> '
+
+usage:
+  tpa: '<gray>Usage: <white>/tpa <player></white></gray>'
+
+error:
+  players-only: '<red>Only players can run this command.</red>'
+  player-not-found: '<red>The player <white><player></white> is not online.</red>'
+  self-request: '<red>You cannot send a teleport request to yourself.</red>'
+  already-pending: '<red>You already have a pending request to <white><player></white>.</red>'
+  target-ignoring: '<red><white><player></white> is not accepting teleport requests right now.</red>'
+  no-request: '<red>There is no pending request from <white><player></white>.</red>'
+  no-requests: '<red>You have no pending teleport requests.</red>'
+  requester-offline: '<red><white><player></white> is no longer online.</red>'
+  teleport-failed: '<red>The teleport could not be completed.</red>'
+
+request:
+  sent: '<green>Request sent to <white><player></white>. It expires in <white><seconds></white> seconds.</green>'
+  received: '<white><player></white> <gray>wants to teleport to you (<white><seconds></white> seconds to respond).</gray> <accept_button> <deny_button>'
+  accepted-sender: '<green><white><player></white> accepted your request. Teleporting you now.</green>'
+  accepted-target: '<green>You accepted the request from <white><player></white>.</green>'
+  denied-sender: '<red><white><player></white> denied your request.</red>'
+  denied-target: '<gray>You denied the request from <white><player></white>.</gray>'
+  expired-sender: '<gray>Your request to <white><player></white> has expired.</gray>'
+  expired-target: '<gray>The request from <white><player></white> has expired.</gray>'
+  cancelled-quit: '<gray>The teleport request was cancelled because <white><player></white> left the server.</gray>'
+
+button:
+  accept: '<green>[Accept]</green>'
+  accept-hover: '<green>Accept request</green>'
+  deny: '<red>[Deny]</red>'
+  deny-hover: '<red>Deny request</red>'
+
+ignore:
+  enabled: '<gray>You will <red>no longer</red> receive teleport requests. Pending requests were discarded.</gray>'
+  disabled: '<gray>You will <green>again</green> receive teleport requests.</gray>'
+
+admin:
+  usage: '<gray>Usage: <white>/teleportrequest reload</white> or <white>/teleportrequest version</white></gray>'
+  reloaded: '<green>Configuration and language files reloaded.</green>'
+  version: '<gray>TeleportRequest version <white><version></white></gray>'
