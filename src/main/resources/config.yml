@@ -1,0 +1,16 @@
+# TeleportRequest - Konfiguration
+# Alle Nachrichten stehen in lang/de.yml bzw. lang/en_US.yml.
+
+request:
+  # Zeitfenster in Sekunden, in dem eine Anfrage angenommen oder abgelehnt werden kann.
+  # Laut Anforderung: 60 Sekunden. Erlaubt sind 5 bis 600.
+  timeout-seconds: 60
+
+language:
+  # Sprache, die genutzt wird, wenn die Client-Sprache unbekannt oder nicht unterstuetzt ist.
+  # Moegliche Werte: de, en_US
+  default: de
+
+  # true  = die im Minecraft-Client eingestellte Sprache entscheidet (de -> Deutsch, en -> US-Englisch)
+  # false = es wird immer die oben gesetzte Standardsprache verwendet
+  use-player-locale: true
