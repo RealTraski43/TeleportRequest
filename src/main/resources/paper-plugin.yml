@@ -1,0 +1,23 @@
+name: TeleportRequest
+version: '${version}'
+main: dev.trask.teleportrequest.TeleportRequestPlugin
+description: '${description}'
+api-version: '26.2'
+authors:
+  - Trask
+permissions:
+  teleportrequest.command.tpa:
+    description: Erlaubt das Senden von Teleportanfragen (/tpa).
+    default: true
+  teleportrequest.command.tpaccept:
+    description: Erlaubt das Annehmen von Teleportanfragen (/tpaccept).
+    default: true
+  teleportrequest.command.tpdeny:
+    description: Erlaubt das Ablehnen von Teleportanfragen (/tpdeny).
+    default: true
+  teleportrequest.command.tpignore:
+    description: Erlaubt das Blockieren eingehender Anfragen (/tpignore).
+    default: true
+  teleportrequest.command.admin:
+    description: Verwaltung des Plugins (/teleportrequest).
+    default: op
